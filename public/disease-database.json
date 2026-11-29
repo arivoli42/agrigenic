@@ -1,0 +1,432 @@
+{
+    "diseases": {
+        "healthy": {
+            "id": "healthy",
+            "name": "Healthy Plant",
+            "nameTamil": "ஆரோக்கியமான தாவரம்",
+            "type": "healthy",
+            "severity": 0,
+            "healthScore": 98,
+            "grade": "A+",
+            "description": "No disease detected. Plant appears healthy with good color and structure.",
+            "priceMultiplier": 1.0,
+            "treatment": "Continue regular care and monitoring. Maintain optimal watering and nutrition.",
+            "affectedParts": []
+        },
+        "early_blight": {
+            "id": "early_blight",
+            "name": "Early Blight",
+            "nameTamil": "ஆரம்ப தீய்ப்பு",
+            "type": "fungal",
+            "severity": 3,
+            "healthScore": 65,
+            "grade": "C",
+            "description": "Fungal disease causing dark spots with concentric rings on older leaves.",
+            "priceMultiplier": 0.65,
+            "treatment": "Remove infected leaves. Apply copper-based fungicide. Improve air circulation. Avoid overhead watering.",
+            "affectedParts": [
+                "leaves"
+            ],
+            "crops": [
+                "tomato",
+                "potato"
+            ]
+        },
+        "late_blight": {
+            "id": "late_blight",
+            "name": "Late Blight",
+            "nameTamil": "பிந்தைய தீய்ப்பு",
+            "type": "fungal",
+            "severity": 5,
+            "healthScore": 30,
+            "grade": "F",
+            "description": "Severe fungal disease that can destroy entire crops rapidly. Water-soaked lesions on leaves and stems.",
+            "priceMultiplier": 0.15,
+            "treatment": "URGENT: Remove and destroy infected plants. Apply fungicide immediately. Prevent spread to healthy plants.",
+            "affectedParts": [
+                "leaves",
+                "stem",
+                "fruit"
+            ],
+            "crops": [
+                "tomato",
+                "potato"
+            ]
+        },
+        "leaf_mold": {
+            "id": "leaf_mold",
+            "name": "Leaf Mold",
+            "nameTamil": "இலை பூஞ்சை",
+            "type": "fungal",
+            "severity": 3,
+            "healthScore": 60,
+            "grade": "C",
+            "description": "Fungal disease causing pale green to yellowish spots on upper leaf surfaces.",
+            "priceMultiplier": 0.60,
+            "treatment": "Reduce humidity. Improve ventilation. Remove infected leaves. Apply fungicide if severe.",
+            "affectedParts": [
+                "leaves"
+            ],
+            "crops": [
+                "tomato"
+            ]
+        },
+        "septoria_leaf_spot": {
+            "id": "septoria_leaf_spot",
+            "name": "Septoria Leaf Spot",
+            "nameTamil": "செப்டோரியா இலைப் புள்ளி",
+            "type": "fungal",
+            "severity": 3,
+            "healthScore": 62,
+            "grade": "C",
+            "description": "Fungal disease with small circular spots with dark borders on leaves.",
+            "priceMultiplier": 0.62,
+            "treatment": "Remove lower infected leaves. Mulch around plants. Apply fungicide preventively.",
+            "affectedParts": [
+                "leaves"
+            ],
+            "crops": [
+                "tomato"
+            ]
+        },
+        "spider_mites": {
+            "id": "spider_mites",
+            "name": "Spider Mites (Two-spotted)",
+            "nameTamil": "சிலந்திப் பூச்சிகள்",
+            "type": "pest",
+            "severity": 4,
+            "healthScore": 50,
+            "grade": "D",
+            "description": "Tiny pests causing stippling, yellowing, and webbing on leaves.",
+            "priceMultiplier": 0.50,
+            "treatment": "Spray with water to dislodge mites. Use neem oil or insecticidal soap. Introduce predatory mites.",
+            "affectedParts": [
+                "leaves"
+            ],
+            "crops": [
+                "tomato",
+                "pepper",
+                "eggplant"
+            ]
+        },
+        "target_spot": {
+            "id": "target_spot",
+            "name": "Target Spot",
+            "nameTamil": "இலக்கு புள்ளி",
+            "type": "fungal",
+            "severity": 3,
+            "healthScore": 58,
+            "grade": "D",
+            "description": "Fungal disease with brown spots having concentric rings resembling a target.",
+            "priceMultiplier": 0.58,
+            "treatment": "Improve air circulation. Remove infected plant debris. Apply copper-based fungicide.",
+            "affectedParts": [
+                "leaves",
+                "stem",
+                "fruit"
+            ],
+            "crops": [
+                "tomato"
+            ]
+        },
+        "yellow_leaf_curl_virus": {
+            "id": "yellow_leaf_curl_virus",
+            "name": "Yellow Leaf Curl Virus",
+            "nameTamil": "மஞ்சள் இலை சுருட்டு வைரஸ்",
+            "type": "viral",
+            "severity": 5,
+            "healthScore": 25,
+            "grade": "F",
+            "description": "Severe viral disease causing upward curling and yellowing of leaves.",
+            "priceMultiplier": 0.10,
+            "treatment": "NO CURE. Remove and destroy infected plants. Control whitefly vectors. Plant resistant varieties.",
+            "affectedParts": [
+                "leaves"
+            ],
+            "crops": [
+                "tomato"
+            ]
+        },
+        "bacterial_spot": {
+            "id": "bacterial_spot",
+            "name": "Bacterial Spot",
+            "nameTamil": "பாக்டீரியா புள்ளி",
+            "type": "bacterial",
+            "severity": 4,
+            "healthScore": 52,
+            "grade": "D",
+            "description": "Bacterial disease causing small dark spots on leaves and fruits.",
+            "priceMultiplier": 0.52,
+            "treatment": "Remove infected parts. Apply copper-based bactericide. Avoid overhead watering. Improve drainage.",
+            "affectedParts": [
+                "leaves",
+                "fruit"
+            ],
+            "crops": [
+                "tomato",
+                "pepper"
+            ]
+        },
+        "mosaic_virus": {
+            "id": "mosaic_virus",
+            "name": "Mosaic Virus",
+            "nameTamil": "மொசைக் வைரஸ்",
+            "type": "viral",
+            "severity": 4,
+            "healthScore": 40,
+            "grade": "E",
+            "description": "Viral disease causing mottled light and dark green patterns on leaves.",
+            "priceMultiplier": 0.30,
+            "treatment": "NO CURE. Remove infected plants. Control aphid vectors. Sanitize tools. Plant resistant varieties.",
+            "affectedParts": [
+                "leaves"
+            ],
+            "crops": [
+                "tomato",
+                "pepper",
+                "cucumber"
+            ]
+        },
+        "powdery_mildew": {
+            "id": "powdery_mildew",
+            "name": "Powdery Mildew",
+            "nameTamil": "தூள் பூஞ்சை",
+            "type": "fungal",
+            "severity": 3,
+            "healthScore": 68,
+            "grade": "C",
+            "description": "Fungal disease causing white powdery coating on leaves and stems.",
+            "priceMultiplier": 0.68,
+            "treatment": "Improve air circulation. Reduce humidity. Apply sulfur or potassium bicarbonate spray. Remove affected leaves.",
+            "affectedParts": [
+                "leaves",
+                "stem"
+            ],
+            "crops": [
+                "grape",
+                "cucumber",
+                "pumpkin",
+                "tomato"
+            ]
+        },
+        "black_rot": {
+            "id": "black_rot",
+            "name": "Black Rot",
+            "nameTamil": "கருப்பு அழுகல்",
+            "type": "fungal",
+            "severity": 4,
+            "healthScore": 45,
+            "grade": "D",
+            "description": "Fungal disease causing circular brown spots on leaves and fruit rot.",
+            "priceMultiplier": 0.45,
+            "treatment": "Remove infected fruit and leaves. Apply fungicide. Prune for better air circulation.",
+            "affectedParts": [
+                "leaves",
+                "fruit"
+            ],
+            "crops": [
+                "grape",
+                "apple"
+            ]
+        },
+        "cedar_apple_rust": {
+            "id": "cedar_apple_rust",
+            "name": "Cedar Apple Rust",
+            "nameTamil": "சீடர் ஆப்பிள் துரு",
+            "type": "fungal",
+            "severity": 3,
+            "healthScore": 64,
+            "grade": "C",
+            "description": "Fungal disease causing bright orange-yellow spots on leaves.",
+            "priceMultiplier": 0.64,
+            "treatment": "Remove nearby juniper trees if possible. Apply fungicide in spring. Rake and destroy fallen leaves.",
+            "affectedParts": [
+                "leaves",
+                "fruit"
+            ],
+            "crops": [
+                "apple"
+            ]
+        },
+        "apple_scab": {
+            "id": "apple_scab",
+            "name": "Apple Scab",
+            "nameTamil": "ஆப்பிள் சொறி",
+            "type": "fungal",
+            "severity": 4,
+            "healthScore": 55,
+            "grade": "D",
+            "description": "Fungal disease causing dark, scabby lesions on fruit and leaves.",
+            "priceMultiplier": 0.45,
+            "treatment": "Remove infected leaves. Apply fungicide before symptoms appear. Plant resistant varieties.",
+            "affectedParts": [
+                "leaves",
+                "fruit"
+            ],
+            "crops": [
+                "apple"
+            ]
+        },
+        "corn_gray_leaf_spot": {
+            "id": "corn_gray_leaf_spot",
+            "name": "Gray Leaf Spot",
+            "nameTamil": "சாம்பல் இலைப் புள்ளி",
+            "type": "fungal",
+            "severity": 3,
+            "healthScore": 60,
+            "grade": "C",
+            "description": "Fungal disease causing long, rectangular gray lesions on corn leaves.",
+            "priceMultiplier": 0.60,
+            "treatment": "Plant resistant hybrids. Rotate crops. Till crop residue. Apply fungicide if severe.",
+            "affectedParts": [
+                "leaves"
+            ],
+            "crops": [
+                "corn"
+            ]
+        },
+        "corn_common_rust": {
+            "id": "corn_common_rust",
+            "name": "Common Rust",
+            "nameTamil": "பொதுவான துரு",
+            "type": "fungal",
+            "severity": 2,
+            "healthScore": 72,
+            "grade": "B",
+            "description": "Fungal disease with small, circular to elongate reddish-brown pustules.",
+            "priceMultiplier": 0.75,
+            "treatment": "Plant resistant varieties. Usually doesn't require treatment unless severe.",
+            "affectedParts": [
+                "leaves"
+            ],
+            "crops": [
+                "corn"
+            ]
+        },
+        "northern_leaf_blight": {
+            "id": "northern_leaf_blight",
+            "name": "Northern Leaf Blight",
+            "nameTamil": "வடக்கு இலை தீய்ப்பு",
+            "type": "fungal",
+            "severity": 4,
+            "healthScore": 50,
+            "grade": "D",
+            "description": "Fungal disease causing long, elliptical gray-green lesions on corn leaves.",
+            "priceMultiplier": 0.50,
+            "treatment": "Plant resistant hybrids. Rotate crops. Apply fungicide if disease is severe early.",
+            "affectedParts": [
+                "leaves"
+            ],
+            "crops": [
+                "corn"
+            ]
+        },
+        "anthracnose": {
+            "id": "anthracnose",
+            "name": "Anthracnose",
+            "nameTamil": "ஆந்த்ராக்னோஸ்",
+            "type": "fungal",
+            "severity": 4,
+            "healthScore": 48,
+            "grade": "D",
+            "description": "Fungal disease causing dark, sunken lesions on fruits and leaves.",
+            "priceMultiplier": 0.48,
+            "treatment": "Remove infected plant parts. Improve air circulation. Apply copper-based fungicide.",
+            "affectedParts": [
+                "leaves",
+                "fruit",
+                "stem"
+            ],
+            "crops": [
+                "mango",
+                "pepper",
+                "cucumber"
+            ]
+        },
+        "downy_mildew": {
+            "id": "downy_mildew",
+            "name": "Downy Mildew",
+            "nameTamil": "கீழ் பூஞ்சை",
+            "type": "fungal",
+            "severity": 4,
+            "healthScore": 54,
+            "grade": "D",
+            "description": "Fungal disease causing yellow patches on upper leaf surface and fuzzy growth underneath.",
+            "priceMultiplier": 0.54,
+            "treatment": "Improve air circulation. Avoid overhead watering. Apply organic fungicide. Remove infected leaves.",
+            "affectedParts": [
+                "leaves"
+            ],
+            "crops": [
+                "grape",
+                "cucumber",
+                "spinach"
+            ]
+        },
+        "root_rot": {
+            "id": "root_rot",
+            "name": "Root Rot",
+            "nameTamil": "வேர் அழுகல்",
+            "type": "fungal",
+            "severity": 5,
+            "healthScore": 20,
+            "grade": "F",
+            "description": "Severe fungal disease affecting roots, causing wilting and plant death.",
+            "priceMultiplier": 0.05,
+            "treatment": "Improve drainage. Reduce watering. Affected plants usually cannot be saved. Prevent spread.",
+            "affectedParts": [
+                "root",
+                "stem"
+            ],
+            "crops": [
+                "all"
+            ]
+        }
+    },
+    "basePrices": {
+        "tomato": 35,
+        "potato": 25,
+        "pepper": 50,
+        "eggplant": 30,
+        "corn": 28,
+        "apple": 80,
+        "grape": 70,
+        "mango": 60,
+        "cucumber": 40,
+        "pumpkin": 35,
+        "spinach": 45,
+        "banana": 35,
+        "lemon": 60,
+        "orange": 55,
+        "cauliflower": 40,
+        "cashew": 900,
+        "coconut": 35,
+        "groundnut": 80,
+        "tapioca": 20,
+        "sugarcane": 3,
+        "turmeric": 120,
+        "rice": 40,
+        "default": 30
+    },
+    "cropNamesTamil": {
+        "tomato": "தக்காளி",
+        "potato": "உருளைக்கிழங்கு",
+        "pepper": "மிளகாய்",
+        "eggplant": "கத்தரிக்காய்",
+        "corn": "சோளம்",
+        "apple": "ஆப்பிள்",
+        "grape": "திராட்சை",
+        "mango": "மாம்பழம்",
+        "cucumber": "வெள்ளரி",
+        "banana": "வாழைப்பழம்",
+        "lemon": "எலுமிச்சை",
+        "cauliflower": "காலிஃப்ளவர்",
+        "cashew": "முந்திரி",
+        "coconut": "தேங்காய்",
+        "groundnut": "நிலக்கடலை",
+        "tapioca": "மரவள்ளி",
+        "sugarcane": "கரும்பு",
+        "turmeric": "மஞ்சள்",
+        "rice": "அரிசி"
+    }
+}
